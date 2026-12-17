@@ -1,0 +1,20 @@
+{
+  "id": "/informatika-trainer/",
+  "name": "Информатика — тренер",
+  "short_name": "Информатика",
+  "description": "Тренажёр по информатике: 300 тренировочных вопросов, варианты и разбор результатов.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#17374b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
